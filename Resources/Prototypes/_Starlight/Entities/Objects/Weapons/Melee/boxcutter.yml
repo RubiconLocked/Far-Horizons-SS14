@@ -64,3 +64,7 @@
   - type: Tag #Far Horizons
     tags:
     - Knife
+    #Far Horizons
+  - type: Contraband
+    allowedDepartments: [ Security, Cargo ]
+    allowedJobs: [ BlueShield ]
