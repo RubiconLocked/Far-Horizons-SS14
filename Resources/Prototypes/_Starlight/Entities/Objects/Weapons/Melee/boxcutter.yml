@@ -1,6 +1,6 @@
 - type: entity
   name: boxcutter
-  parent: [CombatKnife, BaseSecurityCargoContraband]
+  parent: [BaseSecurityCargoContraband, CombatKnife]
   id: WeaponMeleeBoxcutter
   description: Always accidentally cuts whatever is inside the box.
   components:
@@ -64,7 +64,3 @@
   - type: Tag #Far Horizons
     tags:
     - Knife
-    #Far Horizons
-  - type: Contraband
-    allowedDepartments: [ Security, Cargo ]
-    allowedJobs: [ BlueShield ]
